@@ -43,3 +43,4 @@ Bu repo, çalışma alanlarına göre düzenlenmiş geliştirme ve doğrulama ra
 
 - [30 Kasım Çalışma Alanı Değişim Raporu](21.11.2026/30.11.2026_Calisma_Alani_Degisim_Raporu.md)
 - [30 Kasım U01 MAX31865 İnceleme Alanı Çalışma Raporu](21.11.2026/30.11.2026_Calisma_Alani_Degisim_Raporu_205512.md)
+- [30 Kasım U01 MAX31865 Teslim Kaydı Güncellemesi](21.11.2026/30.11.2026_Calisma_Alani_Degisim_Raporu_212512.md)
