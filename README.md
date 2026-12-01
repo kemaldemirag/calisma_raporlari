@@ -47,3 +47,4 @@ Bu repo, çalışma alanlarına göre düzenlenmiş geliştirme ve doğrulama ra
 - [30 Kasım Repo-1 MAX31865 FINAL v2.1 Değişim Raporu](21.11.2026/30.11.2026_Repo-1_v2.1_Degisim_Raporu.md)
 - [1 Aralık Repo-1 MAX31865 S01 İlk Teknik Gözlemleri](21.11.2026/01.12.2026_Calisma_Alani_Degisim_Raporu.md)
 - [1 Aralık Repo-1 MAX31865 S01 Teknik Teslim Durumu](21.11.2026/01.12.2026_Calisma_Alani_Degisim_Raporu_050249.md)
+- [1 Aralık Repo-1 S01 Kanıt Paketi Teslim Durumu](21.11.2026/01.12.2026_Calisma_Alani_Degisim_Raporu_053241.md)
