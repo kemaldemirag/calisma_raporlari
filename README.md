@@ -38,6 +38,7 @@ Bu repo, çalışma alanlarına göre düzenlenmiş geliştirme ve doğrulama ra
 - [U02 G0 Baseline Audit](15.11.2026/baseline-audit.md)
 - [17 Kasım Güncel Çalışma Raporu](15.11.2026/17.11.2026_Son_Calismalar_Gelistirme_ve_Dogrulama_Raporu.docx)
 - [Beş Ürün Reposu Saha Sistemleri Konumlandırma Raporu](15.11.2026/17.11.2026_Bes_Urun_Reposu_Saha_Sistemleri_Konumlandirma_Raporu.docx)
+- [1 Aralık U02 LED Sürücüsü Rev B ve NC01 Çalışma Raporu](15.11.2026/01.12.2026_Calisma_Alani_Degisim_Raporu.md)
 
 ### 21.11.2026
 
